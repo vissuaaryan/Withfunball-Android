@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Withfunball" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#030812</item>
+        <item name="android:statusBarColor">#030812</item>
+        <item name="android:navigationBarColor">#030812</item>
+    </style>
+</resources>
